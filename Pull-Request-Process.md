@@ -1,0 +1,1 @@
+- Authors create pull requests for documentation changes against the `docs` branch. Each pull request should have a clear title and description outline the changes made.
