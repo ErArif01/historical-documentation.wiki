@@ -1,0 +1,1 @@
+- Reviewers provide feedback through comments on the pull request. Authors iterate on their changes based on the feedback until a consensus is reached.
