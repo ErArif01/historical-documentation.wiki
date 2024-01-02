@@ -1,0 +1,1 @@
+- Team members with expertise in  specific areas will be assigned as reviewers. For example, a senior developer might review code-related documentation, and a technical writer may review general content.
